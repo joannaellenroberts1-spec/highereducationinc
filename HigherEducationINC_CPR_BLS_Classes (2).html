@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HigherEducationINC - CPR & BLS Training</title>
+<style>
+  body { margin: 0; font-family: Arial, sans-serif; background-color: #fff0f3; color: #333; }
+  header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { color: #e63946; margin: 0; font-size: 1.5rem; }
+  header p { color: #555; font-size: 0.9rem; margin: 0; }
+  nav a { margin: 0 10px; color: #d6336c; text-decoration: none; font-weight: bold; }
+  nav a:hover { text-decoration: underline; }
+  .hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; padding: 2rem; background: linear-gradient(to right, #ffe3e3, #ffc9c9); }
+  .hero-text { max-width: 500px; margin: 1rem; }
+  .hero-text h2 { color: #c9184a; font-size: 2rem; }
+  .hero-text p { color: #333; margin: 1rem 0; }
+  .hero-text a { background: #e63946; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+  .hero-text a:hover { background: #d62839; }
+  .hero img { width: 400px; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+  section { padding: 2rem; max-width: 1000px; margin: auto; }
+  h3 { color: #c9184a; text-align: center; }
+  .class-card { background: white; border-radius: 10px; padding: 1rem; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin: 1rem; flex: 1 1 calc(33% - 2rem); }
+  .class-card img { width: 100%; border-radius: 10px; }
+  .class-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+  form { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  input, select, button { width: 100%; padding: 10px; margin: 8px 0; border-radius: 6px; border: 1px solid #ccc; }
+  button { background: #e63946; color: white; border: none; font-weight: bold; cursor: pointer; }
+  button:hover { background: #d62839; }
+  footer { background: white; text-align: center; padding: 1rem; margin-top: 2rem; border-top: 1px solid #ccc; }
+  @media(max-width: 768px) {
+    .hero { flex-direction: column; }
+    .class-card { flex: 1 1 100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>HigherEducationINC</h1>
+    <p>Saving lives starts here • Cincinnati, Ohio</p>
+  </div>
+  <nav>
+    <a href="#classes">Classes</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Saving Lives Starts Here</h2>
+    <p>Learn CPR, AED, and BLS with certified instructors. Hands-on training and same-day certification for healthcare professionals and the community.</p>
+    <a href="#register">Register Now</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1598399639866-0a356a363aa8?auto=format&fit=crop&w=900&q=80" alt="CPR Training">
+</section>
+
+<section id="classes">
+  <h3>Our CPR & BLS Courses — $85</h3>
+  <div class="class-grid">
+    <div class="class-card">
+      <img src="https://images.unsplash.com/photo-1629909614347-94f54a05b743?auto=format&fit=crop&w=600&q=80" alt="BLS Class">
+      <h4>BLS for Healthcare Providers</h4>
+      <p>AHA-aligned BLS course for healthcare professionals with hands-on skills and same-day certification.</p>
+    </div>
+    <div class="class-card">
+      <img src="https://images.unsplash.com/photo-1598399639866-0a356a363aa8?auto=format&fit=crop&w=600&q=80" alt="Heartsaver CPR">
+      <h4>Heartsaver CPR/AED</h4>
+      <p>CPR and AED training for workplaces, schools, and individuals.</p>
+    </div>
+    <div class="class-card">
+      <img src="https://images.unsplash.com/photo-1603570417039-b3b8e88b51c6?auto=format&fit=crop&w=600&q=80" alt="Refresher Course">
+      <h4>CPR Refresher</h4>
+      <p>Quick renewal class focused on CPR and AED skill validation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="register">
+  <h3>Register Online</h3>
+  <form action="https://formspree.io/f/example" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="tel" name="phone" placeholder="Phone (513-827-2373)">
+    <select name="class">
+      <option>BLS for Healthcare Providers - $85</option>
+      <option>Heartsaver CPR/AED - $85</option>
+      <option>CPR Refresher - $85</option>
+    </select>
+    <button type="submit">Submit Registration</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h3>Contact Us</h3>
+  <p>Call or Text: <strong>(513) 827-2373</strong></p>
+  <p>Email: <a href="mailto:info@highereducationinc.com">info@highereducationinc.com</a></p>
+</section>
+
+<footer>
+  <p>© 2025 HigherEducationINC. All rights reserved.</p>
+</footer>
+</body>
+</html>
